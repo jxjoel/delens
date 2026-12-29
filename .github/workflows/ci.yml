@@ -12,7 +12,9 @@ jobs:
         with:
           java-version: '21'
           distribution: temurin
-      - run: sdkmanager "platforms;android-37.0" "build-tools;37.0.0"
+      - name: Install Android SDK components
+        run: |
+          "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" "platforms;android-37.0" "build-tools;37.0.0"
       - run: chmod +x gradlew && ./gradlew --no-daemon :patches:generatePatchesList :patches:test :extensions:extension:testDebugUnitTest
       - run: git diff --exit-code -- patches-list.json
       - run: python3 tools/check-bundle.py

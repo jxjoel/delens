@@ -1,7 +1,7 @@
 {
-  "created_at": "",
-  "description": "",
-  "download_url": "",
+  "created_at": "2026-12-29T18:41:17",
+  "description": "## 1.0.0 (2026-12-29)\n\n### ✨ New Features\n\n* add DeLens patches ([a4e1fca](https://github.com/jxjoel/delens/commit/a4e1fca694e53618e2805088104d617813484981))",
+  "download_url": "https://github.com/jxjoel/delens/releases/download/v1.0.0/lens-enhanced-1.0.0.mpp",
   "signature_download_url": "",
-  "version": ""
+  "version": "1.0.0"
 }

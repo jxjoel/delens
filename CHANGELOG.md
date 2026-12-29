@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.0.0 (2026-12-29)
+
+### ✨ New Features
+
+* add DeLens patches ([a4e1fca](https://github.com/jxjoel/delens/commit/a4e1fca694e53618e2805088104d617813484981))
+
 ## 0.1.0-dev.10
 
 - Change the default DeLens ID to `app.lensenhanced.delens`.

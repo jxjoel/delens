@@ -1,6 +1,6 @@
 {
   "NOTE": "Generated for Lens Enhanced using ./gradlew generatePatchesList.",
-  "version": "0.1.0-dev.10",
+  "version": "1.0.0",
   "patches": [
     {
       "name": "AMOLED review screen",

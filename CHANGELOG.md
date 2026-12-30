@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.0.1 (2026-12-30)
+
+* Signed the Morphe bundle with Ed25519. Check fingerprint `2276 b684 c192 8653` before trusting the source.
+* Updated Bouncy Castle, Guava, jose4j, JDOM and Commons Lang on the build and patching classpaths. See AUDIT.md for remaining release tooling advisories.
+* Kept the same 15 patches, defaults and Android extension as v1.0.0.
+
+All 64 local unit tests and 27 patching checks passed. This release has not been tested on a phone.
+
 ## 1.0.0 (2026-12-29)
 
 ### ✨ New Features

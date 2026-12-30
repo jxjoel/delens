@@ -88,7 +88,7 @@
     [
       "@semantic-release/exec",
       {
-        "prepareCmd": "python3 tools/release.py ${nextRelease.version} && ./gradlew --no-daemon clean :patches:generatePatchesList :patches:test :extensions:extension:testDebugUnitTest && python3 tools/check-bundle.py && python3 tools/release.py ${nextRelease.version} --verify"
+        "prepareCmd": "python3 tools/release.py ${nextRelease.version} && ./gradlew --no-daemon clean :patches:generatePatchesList :patches:test :extensions:extension:testDebugUnitTest && node verify-signature.mjs patches/build/libs/lens-enhanced-${nextRelease.version}.mpp patches-bundle.json && python3 tools/check-bundle.py && python3 tools/release.py ${nextRelease.version} --verify"
       }
     ],
     [

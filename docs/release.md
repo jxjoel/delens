@@ -20,11 +20,12 @@ GitHub release when manually started with a qualifying commit. Review
    contents, tags and releases. The workflow requests contents: write.
    Branch rules must permit the bot's two commits. No personal token,
    package registry secret or PR approval setting is required.
-5. Optional before the first release, run `./gradlew generateSigningKey`.
-   Commit only morphe-signing.pub. Store the private file contents under
-   **Settings → Secrets and variables → Actions → New repository secret**
-   as MORPHE_SIGNING_KEY. Back it up privately. Omit both for unsigned
-   builds. This is separate from signing a patched Android app.
+5. Keep the original DeLens signing key for all updates. Only a new fork
+   should generate its own pair with `./gradlew generateSigningKey`.
+   Commit only morphe-signing.pub. Store the matching private file contents
+   in **Settings → Secrets and variables → Actions → New repository secret**
+   as MORPHE_SIGNING_KEY. Keep a secure offline backup. The release checks
+   the embedded signature and feed public key before publishing.
 6. Wait for **Verify** to pass. When ready to publish, open **Actions →
    Release → Run workflow**, choose **main** and run. The template's
    semantic-release tooling derives the version from commits. The first
